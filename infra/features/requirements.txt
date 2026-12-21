@@ -35,7 +35,7 @@ torch==2.12.0+cpu
 faiss-cpu==1.14.3
 
 alembic==1.19.1
-feast[postgres,redis]==0.65.0
+feast[postgres,redis]==0.67.0
 fastapi==0.141.1
 lightgbm==4.7.0
 psycopg2-binary==2.9.12
