@@ -20,7 +20,7 @@ dependencies = [
     "implicit",
     "faiss-cpu",
     # Feature store
-    "feast[postgres,redis]==0.65.0",
+    "feast[postgres,redis]==0.67.0",
     # Tracking
     "mlflow",
     # Orchestration
